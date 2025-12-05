@@ -1,0 +1,25 @@
+{
+  "name": "samuel-tosin-wealth-portfolio",
+  "version": "1.0.0",
+  "description": "Premium 3D immersive portfolio website",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint src --ext .js"
+  },
+  "dependencies": {
+    "three": "^r128",
+    "gsap": "^3.12.2",
+    "lenis": "^1.1.9",
+    "@theatre/core": "^0.8.0",
+    "@theatre/studio": "^0.8.0",
+    "postprocessing": "^6.32.0"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "@vitejs/plugin-basic-ssl": "^1.0.0",
+    "eslint": "^8.50.0"
+  }
+}

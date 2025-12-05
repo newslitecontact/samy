@@ -1,0 +1,188 @@
+/* Main Stylesheet */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: #000;
+    color: #fff;
+}
+
+/* Canvas Container */
+#canvas-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+canvas {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+/* DOM Container - Overlaid on canvas */
+#dom-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 2;
+    pointer-events: none;
+}
+
+.world-section {
+    position: absolute;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    pointer-events: auto;
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+
+/* Prelude / Loading */
+.loader {
+    text-align: center;
+}
+
+.loader-bar {
+    width: 100px;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #fff, transparent);
+    margin: 20px auto;
+    animation: loading 2s ease-in-out infinite;
+}
+
+@keyframes loading {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 1; }
+}
+
+.loader-text {
+    font-size: 14px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    opacity: 0.7;
+    animation: fadeInOut 3s ease-in-out infinite;
+}
+
+@keyframes fadeInOut {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 1; }
+}
+
+/* Hero Section */
+.hero-content {
+    text-align: center;
+    z-index: 10;
+}
+
+.hero-title {
+    font-size: clamp(3rem, 10vw, 8rem);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    background: linear-gradient(135deg, #fff, #888);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+
+.hero-subtitle {
+    font-size: clamp(1rem, 3vw, 2rem);
+    font-weight: 300;
+    letter-spacing: 0.1em;
+    opacity: 0.7;
+    text-transform: uppercase;
+}
+
+/* Portfolio Grid */
+.portfolio-grid {
+    width: 90%;
+    max-width: 1400px;
+    text-align: center;
+}
+
+.portfolio-grid h2 {
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    opacity: 0.9;
+}
+
+/* Certifications */
+.certifications-content {
+    width: 90%;
+    max-width: 1200px;
+    text-align: center;
+}
+
+.certifications-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+}
+
+/* Contact Void */
+.contact-void {
+    text-align: center;
+    color: #999;
+}
+
+.contact-void h2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.contact-void p {
+    font-size: 1rem;
+    opacity: 0.6;
+}
+
+/* Footer */
+.footer-3d {
+    text-align: center;
+    font-size: 0.875rem;
+    opacity: 0.5;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1rem;
+    }
+
+    .portfolio-grid h2,
+    .certifications-content h2,
+    .contact-void h2 {
+        font-size: 1.5rem;
+    }
+}
+
+/* Utility Classes */
+.hidden {
+    display: none !important;
+}
+
+.pointer-events-none {
+    pointer-events: none;
+}
